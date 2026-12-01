@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 图标前景：两个对话气泡，象征双向同传。纯矢量，不需要 PNG。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,32h30a6,6 0 0 1 6,6v16a6,6 0 0 1 -6,6h-16l-10,8v-8h-4a6,6 0 0 1 -6,-6v-16a6,6 0 0 1 6,-6z" />
+    <path
+        android:fillColor="#B3E5FC"
+        android:pathData="M52,50h26a6,6 0 0 1 6,6v14a6,6 0 0 1 -6,6h-3v7l-9,-7h-14a6,6 0 0 1 -6,-6v-14a6,6 0 0 1 6,-6z" />
+</vector>

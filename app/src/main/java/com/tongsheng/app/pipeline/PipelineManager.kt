@@ -222,7 +222,8 @@ class PipelineManager(private val container: AppContainer) {
     /** 页面销毁时调，彻底清干净 */
     fun destroy() {
         stop()
-        scope.cancelChildren()
+        // scope 是 CoroutineScope，cancelChildren 是 Job 的扩展，得先取出 Job
+        scope.coroutineContext[Job]?.cancelChildren()
     }
 
     fun consumeNotice() {

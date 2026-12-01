@@ -220,7 +220,8 @@ class AudioRouter(private val context: Context) {
             type == AudioDeviceInfo.TYPE_BLE_HEADSET ||
                 type == AudioDeviceInfo.TYPE_BLE_SPEAKER ||
                 type == AudioDeviceInfo.TYPE_BLE_BROADCAST ||
-                type == AudioDeviceInfo.TYPE_HEADSET
+                // 助听器也走 BLE，对这类用户同样算「耳机侧」
+                type == AudioDeviceInfo.TYPE_HEARING_AID
         } else false
     }
 }
